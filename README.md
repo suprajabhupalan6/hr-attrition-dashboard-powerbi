@@ -1,5 +1,3 @@
-# hr-attrition-dashboard-powerbi
-HR attrition analysis dashboard in Power BI using the IBM HR dataset
 # HR Attrition Analytics Dashboard (Power BI)
 
 I built this Power BI dashboard to find out **who is leaving a company and why**, using a public HR dataset. It is an end-to-end beginner project covering data cleaning, DAX measures and dashboard design.
