@@ -27,10 +27,10 @@ Power BI Desktop · Power Query · DAX
 ## Dashboard Preview
 
 ### Page 1: Executive Overview
-![Executive Overview](screenshots/page1_executive_overview.png)
-
+![Executive Overview](Executive%20Overview.png)
 ### Page 2: Drivers of Attrition
-![Drivers of Attrition](screenshots/page2_drivers_of_attrition.png)
+![Drivers of Attrition](Drivers%20of%20Attrition.png)
+
 
 ## Key Findings
 - The overall attrition rate is **16.1%** (237 of 1,470 employees).
